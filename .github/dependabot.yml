@@ -1,0 +1,12 @@
+version: 2
+updates:
+  - package-ecosystem: "maven"
+    directory: "/"
+    schedule:
+      interval: "weekly" # can also be "daily"
+    open-pull-requests-limit: 5
+    allow:
+      - dependency-type: "all"
+    ignore:
+      - dependency-name: "org.apache.logging.log4j:log4j-core"
+        versions: ["2.14.0"] # example, only if you want to skip some versions

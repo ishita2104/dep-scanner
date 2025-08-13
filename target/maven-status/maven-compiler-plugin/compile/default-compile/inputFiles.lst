@@ -1,0 +1,7 @@
+/Users/ishitac/Documents/security-agent/dep-scanner/src/main/java/com/agentic/security/OsvClient.java
+/Users/ishitac/Documents/security-agent/dep-scanner/src/main/java/com/agentic/security/models/CveInfo.java
+/Users/ishitac/Documents/security-agent/dep-scanner/src/main/java/com/agentic/security/DependencyResolver.java
+/Users/ishitac/Documents/security-agent/dep-scanner/src/main/java/com/agentic/security/OssIndexClient.java
+/Users/ishitac/Documents/security-agent/dep-scanner/src/main/java/com/agentic/security/SecurityAgent.java
+/Users/ishitac/Documents/security-agent/dep-scanner/src/main/java/com/agentic/security/models/DependencyInfo.java
+/Users/ishitac/Documents/security-agent/dep-scanner/src/main/java/com/agentic/security/DepScanner.java
